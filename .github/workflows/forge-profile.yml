@@ -1,0 +1,29 @@
+name: Forge profile
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - profile.config.yml
+      - .github/workflows/forge-profile.yml
+  schedule:
+    - cron: '17 3 * * *' # refresh stats every night
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: forge-profile
+  cancel-in-progress: false
+
+jobs:
+  forge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: einfachlucaa/profile-forge@v1
+        # Optional: include private contributions by adding a PROFILE_FORGE_TOKEN secret (scope: read:user)
+        # with:
+        #   token: ${{ secrets.PROFILE_FORGE_TOKEN }}
