@@ -6,6 +6,7 @@
 username: einfachlucaa
 template: aurora
 theme: frost
+font: orbitron   # system | orbitron | space-grotesk | chakra-petch | unbounded | sora
 
 profile:
   name: Luca
