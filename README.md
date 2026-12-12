@@ -23,7 +23,7 @@ I value **clean architecture, performance and maintainability** in every system 
 </p>
 
 <p align="center">
-<sub><b>LANGUAGES</b></sub><br/>
+<img src="./profile-forge/stack/group-languages.svg" alt="Languages" /><br/>
 <a href="https://openjdk.org/"><img src="./profile-forge/stack/openjdk.svg" alt="Java" title="Java" width="100" height="82" /></a>
 <a href="https://www.typescriptlang.org/"><img src="./profile-forge/stack/typescript.svg" alt="TypeScript" title="TypeScript" width="100" height="82" /></a>
 <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="./profile-forge/stack/javascript.svg" alt="JavaScript" title="JavaScript" width="100" height="82" /></a>
@@ -34,14 +34,14 @@ I value **clean architecture, performance and maintainability** in every system 
 </p>
 
 <p align="center">
-<sub><b>RUNTIME &amp; FRAMEWORKS</b></sub><br/>
+<img src="./profile-forge/stack/group-runtime-frameworks.svg" alt="Runtime &amp; Frameworks" /><br/>
 <a href="https://nodejs.org/"><img src="./profile-forge/stack/nodedotjs.svg" alt="Node.js" title="Node.js" width="100" height="82" /></a>
 <a href="https://expressjs.com/"><img src="./profile-forge/stack/express.svg" alt="Express" title="Express" width="100" height="82" /></a>
 <a href="https://nextjs.org/"><img src="./profile-forge/stack/nextdotjs.svg" alt="Next.js" title="Next.js" width="100" height="82" /></a>
 </p>
 
 <p align="center">
-<sub><b>BUILD &amp; DATA</b></sub><br/>
+<img src="./profile-forge/stack/group-build-data.svg" alt="Build &amp; Data" /><br/>
 <a href="https://gradle.org/"><img src="./profile-forge/stack/gradle.svg" alt="Gradle" title="Gradle" width="100" height="82" /></a>
 <a href="https://maven.apache.org/"><img src="./profile-forge/stack/apachemaven.svg" alt="Apache Maven" title="Apache Maven" width="100" height="82" /></a>
 <a href="https://www.mongodb.com/"><img src="./profile-forge/stack/mongodb.svg" alt="MongoDB" title="MongoDB" width="100" height="82" /></a>
@@ -49,13 +49,13 @@ I value **clean architecture, performance and maintainability** in every system 
 </p>
 
 <p align="center">
-<sub><b>WEB LAYER</b></sub><br/>
+<img src="./profile-forge/stack/group-web-layer.svg" alt="Web Layer" /><br/>
 <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="./profile-forge/stack/html5.svg" alt="HTML5" title="HTML5" width="100" height="82" /></a>
 <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="./profile-forge/stack/css.svg" alt="CSS" title="CSS" width="100" height="82" /></a>
 </p>
 
 <p align="center">
-<sub><b>TOOLING &amp; IDES</b></sub><br/>
+<img src="./profile-forge/stack/group-tooling-ides.svg" alt="Tooling &amp; IDEs" /><br/>
 <a href="https://code.visualstudio.com/"><img src="./profile-forge/stack/vscode.svg" alt="VS Code" title="VS Code" width="100" height="82" /></a>
 <a href="https://www.jetbrains.com/idea/"><img src="./profile-forge/stack/intellijidea.svg" alt="IntelliJ IDEA" title="IntelliJ IDEA" width="100" height="82" /></a>
 <a href="https://www.jetbrains.com/rider/"><img src="./profile-forge/stack/rider.svg" alt="Rider" title="Rider" width="100" height="82" /></a>
