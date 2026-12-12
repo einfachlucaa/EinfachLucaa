@@ -18,6 +18,8 @@ profile:
     - Server Architect
     - Plugin Developer
     - FiveM & Lua Developer
+  # Stats shown in the banner panel (up to 4)
+  stats: [contributions, commits, contributedTo, repos]
 
 about:
   title: About me
