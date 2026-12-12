@@ -24,6 +24,6 @@ jobs:
       - uses: actions/checkout@v7
 
       - uses: einfachlucaa/profile-forge@v1
-        # Optional: include private contributions by adding a PROFILE_FORGE_TOKEN secret (scope: read:user)
-        # with:
-        #   token: ${{ secrets.PROFILE_FORGE_TOKEN }}
+        with:
+          # Add a PROFILE_FORGE_TOKEN secret (scope: read:user) to include private contributions.
+          token: ${{ secrets.PROFILE_FORGE_TOKEN || github.token }}
