@@ -86,7 +86,7 @@ I value **clean architecture, performance and maintainability** in every system 
 
 <p align="center">
 <a href="https://github.com/ElectronStudios/electron-client-info"><img src="./profile-forge/projects/electronstudios-electron-client-info.svg" alt="ElectronStudios/electron-client-info" width="49%" /></a>
-<a href="https://github.com/einfachlucaa/tva-discord-bot"><img src="./profile-forge/projects/einfachlucaa-tva-discord-bot.svg" alt="einfachlucaa/tva-discord-bot" width="49%" /></a>
+<a href="https://github.com/einfachlucaa/TVA-Studio"><img src="./profile-forge/projects/einfachlucaa-tva-studio.svg" alt="einfachlucaa/TVA-Studio" width="49%" /></a>
 </p>
 
 <p align="center">
